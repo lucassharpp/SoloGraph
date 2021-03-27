@@ -1,0 +1,20 @@
+# Python caches and build outputs
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment directories
+.env/
+.venv/
+env/
+venv/
+
+# IDE and editor directories
+.vscode/
+.idea/
+
+# Logs and lock files
+*.log
+poetry.lock
+
+AGENTS.md
