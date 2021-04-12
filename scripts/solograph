@@ -1,0 +1,8 @@
+#!/usr/bin/env python3
+"""Entry point wrapper for SoloGraph Idea Loom."""
+
+from solograph.cli import main
+
+
+if __name__ == "__main__":
+    main()
