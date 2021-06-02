@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "solograph-idea-loom"
+version = "0.1.0"
+description = "A lightweight CLI for journaling solo project sparks."
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "lucassharpp", email = "mxsjhi4498@outlook.com"}]
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+solograph = "solograph.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
