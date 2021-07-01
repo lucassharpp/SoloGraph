@@ -1,0 +1,43 @@
+[
+  {
+    "title": "Async project recap board",
+    "area": "tool",
+    "description": "Capture what was done on each micro-commit so the nightly log stays honest.",
+    "tags": [
+      "tooling",
+      "journal"
+    ],
+    "actions": [
+      {
+        "label": "Sketch data layout",
+        "due_on": "2021-07-05T18:00:00Z",
+        "done": false
+      },
+      {
+        "label": "Write CLI helpers",
+        "due_on": "2021-07-06T20:00:00Z",
+        "done": false
+      }
+    ],
+    "created_at": "2021-07-01T09:30:12Z",
+    "status": "building"
+  },
+  {
+    "title": "Tumblr-style learning log",
+    "area": "learning",
+    "description": "Let the log own a little ambient research flow.",
+    "tags": [
+      "learning",
+      "personal"
+    ],
+    "actions": [
+      {
+        "label": "Draft nightly notes",
+        "due_on": "2021-07-02T23:30:00Z",
+        "done": true
+      }
+    ],
+    "created_at": "2021-06-28T21:14:50Z",
+    "status": "paused"
+  }
+]
