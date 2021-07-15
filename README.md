@@ -16,3 +16,7 @@ SoloGraph Idea Loom is a solo hobby project that captures lightning-strike conce
 1. Keep every change tiny, document it, and commit with realistic daily timestamps.
 2. Add new helpers as the need for feature scope grows.
 3. Generate short bursts of docs that read like a person reflecting on each milestone.
+
+## Testing and iteration
+
+The repository keeps a modest test suite under `tests/` that exercises serialization and persistence helpers; running `python -m pytest` should stay fast even on a nightly laptop. The CLI sits at `scripts/solograph`, and `data/sample_ideas.json` mirrors how the JSON log evolves as new sparks arrive.
